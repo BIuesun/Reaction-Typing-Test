@@ -1,0 +1,38 @@
+.reaction-test {
+    width: 100%;
+    max-width: 900px;
+    min-height: 400px;
+    margin: 4rem auto 0;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.reaction-message {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.reaction-test.idle {
+    background: #2a2a3d;
+}
+
+.reaction-test.waiting {
+    background: #c0392b;
+}
+
+.reaction-test.ready {
+    background: #27ae60; 
+}
+
+.reaction-test.clicked {
+    background: var(--purple);
+}
+
+.reaction-test.too-soon {
+    background: #e67e22; 
+}
