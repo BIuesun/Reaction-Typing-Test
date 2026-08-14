@@ -27,7 +27,7 @@ export default function TypingTest() {
     <div className="typing-test" onClick={focusInput}>
       {isFinished ? (
         <div className="results">
-          <p className="wpm-display">{wmp} WPM</p> {/* {wmp} */}
+          <p className="wpm-display">{wpm} WPM</p> {/* {wpm} */}
           
           <button className="new-quote-btn" onClick={fetchNewQuote}>
             Try Another
